@@ -1,0 +1,472 @@
+{
+  "site": "https://neonbox.ukmstore.id",
+  "generated": "2026-12-10",
+  "items": [
+    {
+      "url": "/googlea183ebffc3e4e17b (1)",
+      "score": 40,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/googlea183ebffc3e4e17b",
+      "score": 40,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "near_duplicate",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/jangkauan",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/jasa-buat-neon-box-bandung-barat",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/jasa-buat-neon-box-bandung",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/jasa-buat-neon-box-banjar",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/jasa-buat-neon-box-bekasi",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/jasa-buat-neon-box-bogor",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/jasa-buat-neon-box-ciamis",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/jasa-buat-neon-box-cianjur",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/jasa-buat-neon-box-cilegon",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/jasa-buat-neon-box-cimahi",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/jasa-buat-neon-box-cirebon",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/jasa-buat-neon-box-depok",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/jasa-buat-neon-box-garut",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/jasa-buat-neon-box-indramayu",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/jasa-buat-neon-box-jakarta-barat",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/jasa-buat-neon-box-jakarta-pusat",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/jasa-buat-neon-box-jakarta-selatan",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/jasa-buat-neon-box-jakarta-timur",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/jasa-buat-neon-box-jakarta-utara",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/jasa-buat-neon-box-karawang",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/jasa-buat-neon-box-kepulauan-seribu",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/jasa-buat-neon-box-kuningan",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/jasa-buat-neon-box-lebak",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/jasa-buat-neon-box-majalengka",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/jasa-buat-neon-box-pandeglang",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/jasa-buat-neon-box-pangandaran",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/jasa-buat-neon-box-purwakarta",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/jasa-buat-neon-box-serang",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/jasa-buat-neon-box-subang",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/jasa-buat-neon-box-sukabumi",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/jasa-buat-neon-box-sumedang",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/jasa-buat-neon-box-tangerang-selatan",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/jasa-buat-neon-box-tangerang",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/jasa-buat-neon-box-tasikmalaya",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/kontak",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title"
+      ]
+    },
+    {
+      "url": "/tentang",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title"
+      ]
+    }
+  ]
+}
